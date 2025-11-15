@@ -60,7 +60,7 @@ function App() {
     <div className="m-10 place-items-center bg-slate-200 md:p-40">
       <input
         type="text"
-        placeholder="Enter to do"
+        placeholder="Enter to do items"
         value={todo}
         onChange={(e) => setTodo(e.target.value)} className="" />
       <button onClick={HandleAddToDo}>Create To Do</button><br/>
